@@ -1,10 +1,4 @@
-import {
-  ArrowDown,
-  ArrowUpRight,
-  MapPin,
-  CodeXml,
-  Database,
-} from "lucide-react";
+import {ArrowDown,ArrowUpRight,MapPin,CodeXml,Database,} from "lucide-react";
 
 import { profile as p, projects } from "../data/portfolio";
 import { Socials } from "../components/Shared";
