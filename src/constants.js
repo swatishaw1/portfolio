@@ -35,6 +35,25 @@ import lakeTownLogo from "./assets/education_logo/lakeTown_logo.jpeg";
 import multitenantLogo from "./assets/project_work_logo/multitenant_logo.png";
 import dropbgLogo from "./assets/project_work_logo/dropbg_logo.png";
 import emailWriterLogo from "./assets/project_work_logo/email_writer_ai.png";
+const loadBalancerLogo = `data:image/svg+xml,${encodeURIComponent(`
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="25" fill="#0F172A"/>
+  <g stroke="#38BDF8" stroke-width="5" fill="none">
+    <path d="M100 55 V95 H40 V130"/>
+    <path d="M100 95 V130"/>
+    <path d="M100 95 H160 V130"/>
+  </g>
+  <rect x="65" y="25" width="70" height="40" rx="8" fill="#3B82F6"/>
+  <text x="100" y="51" text-anchor="middle"
+        font-family="Arial" font-size="18"
+        font-weight="bold" fill="white">LB</text>
+  <g fill="#14B8A6">
+    <rect x="18" y="130" width="44" height="40" rx="6"/>
+    <rect x="78" y="130" width="44" height="40" rx="6"/>
+    <rect x="138" y="130" width="44" height="40" rx="6"/>
+  </g>
+</svg>
+`)}`;
 
 export const SkillsInfo = [
   {
@@ -206,4 +225,25 @@ export const projects = [
     webapp:
       "https://drive.google.com/file/d/1e7uYdv4-5jmPrHoYp9bQpgvI_E6vgtyv/view",
   },
+  {
+  id: 3,
+  title: "Layer 7 HTTP Load Balancer",
+  description:
+    "A Java-based HTTP load balancer supporting four routing algorithms, health checks, circuit breakers, retries, and bounded request queues. Deployed across 6 AWS EC2 instances and benchmarked at up to 1,500 requests per second using k6.",
+  image: loadBalancerLogo,
+  tags: [
+    "Java 21",
+    "Spring Boot",
+    "AWS EC2",
+    "Docker",
+    "Multithreading",
+    "Load Balancing",
+    "Circuit Breaker",
+    "k6",
+    "GitHub Actions",
+    "JUnit",
+    "Mockito",
+  ],
+  github: "https://github.com/swatishaw1/LoadBalancer",
+},
 ];
