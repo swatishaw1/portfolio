@@ -6,7 +6,7 @@ export const profile = {
   location: "Kolkata, India",
   email: "swatishaw104@gmail.com",
   availableForWork: true,
-  availability: "Open to software engineering roles",
+  availability: "Available for Full-Time Roles",
   description:
     "I’m a Computer Science student who enjoys building backend systems, exploring how they scale, and understanding why they fail. I also contribute to Apache Fineract, an open-source banking platform.",
   image: "/images/profile/swati.png",
