@@ -13,6 +13,7 @@ export default function Hero() {
         )}
         <h1>
           {p.name}
+          <span>.</span>
         </h1>
         <h2>
           {p.role} <b>/</b> {p.specialty}
